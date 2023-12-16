@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include strategic_five *.css
+recursive-include strategic_five *.csv
+recursive-include strategic_five *.html
+recursive-include strategic_five *.ico
+recursive-include strategic_five *.js
+recursive-include strategic_five *.json
+recursive-include strategic_five *.md
+recursive-include strategic_five *.png
+recursive-include strategic_five *.py
+recursive-include strategic_five *.svg
+recursive-include strategic_five *.txt
+recursive-exclude strategic_five *.pyc
