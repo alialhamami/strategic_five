@@ -4,4 +4,5 @@ Strategic system
 
 #### License
 
-MIT
+MIT# strategic_five
+# strategic_five
